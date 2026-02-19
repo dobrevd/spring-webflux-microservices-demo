@@ -1,7 +1,7 @@
 package com.dobrev.webflux_playground.sec05.filter;
 
 
-import io.netty.handler.codec.http.HttpMethod;
+import org.springframework.http.HttpMethod;
 import org.springframework.core.annotation.Order;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
